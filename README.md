@@ -1,5 +1,5 @@
 # Sajal Bhattarai
-Data Engineer | Cloud-Native Data Systems | Scalable Architecture
+Senior Data Engineer | Cloud-Native Data Systems | Scalable Architecture
 
 I design and build production-grade data platforms that transform raw data into reliable, analytics-ready systems.
 
