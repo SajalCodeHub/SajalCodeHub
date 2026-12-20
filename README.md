@@ -47,6 +47,12 @@ My contribution focuses on time-series analytics, recovery trends, and database-
 
 **Tools:** PostgreSQL, Supabase, SQL
 
+### [Data Engineering Portfolio](https://github.com/SajalCodeHub/Data-Engineering-Portfolio)
+
+A collection of engineering case studies covering healthcare insurance analytics, stock market streaming, COVID-19 analytics, and automated AWS ETL.
+
+**Tools:** Kafka, dbt, Databricks, PySpark, Redshift, AWS Glue, MinIO
+
 ## Current Interests
 
 - Security operations and detection engineering
