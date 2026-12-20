@@ -19,6 +19,18 @@ Defensive security analytics platform built around Wazuh.
 
 **Tools:** Python, Wazuh, Docker, Linux, MITRE ATT&CK
 
+### [E-Commerce Data Platform](https://github.com/SajalCodeHub/Ecom-data-platform)
+
+An event-driven data platform for processing e-commerce transactions, customer activity, product updates, and clickstream events.
+
+- Streams and processes events using Apache Kafka and Python.
+- Loads partitioned data from Amazon S3 into Snowflake.
+- Builds analytical fact and dimension tables using dbt.
+- Coordinates workflows and data quality checks through Apache Airflow.
+
+**Tools:** Python, Kafka, Snowflake, dbt, AWS S3, Airflow, Terraform
+
+
 ### [Fintech Transaction Pipeline](https://github.com/SajalCodeHub/Fintech-pipeline)
 
 A batch-processing pipeline for financial transaction data.
