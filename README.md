@@ -1,81 +1,61 @@
 # Sajal Bhattarai
-Senior Data Engineer | Cloud-Native Data Systems | Scalable Architecture
 
-I design and build production-grade data platforms that transform raw data into reliable, analytics-ready systems.
+Computer Science Graduate Student | Data Engineering & Cybersecurity
 
----
+I enjoy building systems that process data, monitor security events, and solve practical technical problems.
 
-##  Engineering Philosophy
+This repository collection documents my hands-on projects across cybersecurity, data engineering, and cloud computing.
 
-Data engineering is not just about moving data.  
-It is about building systems that are predictable, observable, and scalable under real-world constraints.
+## Featured Projects
 
-I focus on:
+### [SentinelOps](https://github.com/SajalCodeHub/SentinelOps)
 
-- Reliability before complexity  
-- Performance before abstraction  
-- Clarity before cleverness  
+Defensive security analytics platform built around Wazuh.
 
----
+- Normalizes endpoint security findings and detects authentication anomalies.
+- Correlates related alerts into security incidents.
+- Reconstructs investigation timelines and maps relevant behaviors to MITRE ATT&CK.
+- Validated in a Docker-based Wazuh lab with 28 passing automated tests.
 
-## 🏗 Core Focus Areas
+**Tools:** Python, Wazuh, Docker, Linux, MITRE ATT&CK
 
-- Distributed data processing with Apache Spark  
-- Production orchestration with Apache Airflow  
-- Dimensional modeling (Star & Snowflake schemas)  
-- Warehouse optimization & query performance tuning  
-- Incremental data loading strategies  
-- Medallion (Bronze-Silver-Gold) architecture  
-- AI-integrated enrichment pipelines  
-- Vector-based semantic search systems  
+### [Fintech Transaction Pipeline](https://github.com/SajalCodeHub/Fintech-pipeline)
 
----
+A batch-processing pipeline for financial transaction data.
 
-## 🔬 What I Enjoy Building
+- Orchestrates daily processing through Apache Airflow.
+- Transforms transaction data using PySpark across Bronze, Silver, and Gold layers.
+- Stores partitioned Parquet datasets in Amazon S3.
 
-- End-to-end ELT pipelines from ingestion → transformation → warehouse  
-- Systems that process hundreds of thousands to millions of records daily  
-- High-availability DAG workflows with SLA monitoring  
-- Spark workloads tuned for cost and performance efficiency  
-- Structured data models that reduce downstream analytics friction  
+**Tools:** Python, PySpark, Airflow, AWS S3, Docker
 
----
+### [AWS Event-Driven Pipeline](https://github.com/SajalCodeHub/Aws-event-driven-pipeline)
 
-##  Technical Environment
+An asynchronous cloud data pipeline that triggers ETL processing in response to queue messages.
 
-Python | SQL | Apache Spark | Databricks | Airflow  
-Snowflake | PostgreSQL | Redshift | BigQuery  
-AWS | Azure | GCP  
-Kafka | Docker | Linux | Git  
+- Uses SQS messages to trigger Lambda functions.
+- Initiates AWS Glue jobs to transform CSV datasets.
+- Writes processed data to Amazon S3.
 
----
+**Tools:** AWS Lambda, SQS, Glue, S3, Python
 
-##  Selected Work
+### [ANCHOR](https://github.com/SajalCodeHub/Anchor-recovery-app)
 
-🔹 End-to-End Ecommerce Data Pipeline  
-Scalable ingestion and transformation pipeline with orchestration and warehouse modeling.
+A privacy-focused habit and addiction recovery application developed as a graduate team project.
 
-🔹 AI-Powered Semantic Search  
-RAG-based vector similarity system with pgvector for structured product search.
+My contribution focuses on time-series analytics, recovery trends, and database-backed analytical workflows.
 
-🔹 SQL Pattern Repository  
-Structured query pattern reference for warehouse optimization and data modeling.
+**Tools:** PostgreSQL, Supabase, SQL
 
----
+## Current Interests
 
-##  Continuous Improvement
+- Security operations and detection engineering
+- Data engineering and workflow orchestration
+- Cloud infrastructure and automation
+- Database systems and analytics
 
-Currently exploring:
+## Connect
 
-- Advanced Spark optimization strategies  
-- Efficient warehouse partitioning & indexing  
-- Scalable RAG architectures  
-- Observability patterns in data pipelines  
+[LinkedIn](https://www.linkedin.com/in/sajal-bhattarai-912347216)
 
----
-
-## 🤝 Connect
-
-LinkedIn: www.linkedin.com/in/sajal-bhattarai-912347216  
-Portfolio: Coming soon  
-Email: jobsajalbhattarai@gmail.com
+Open to Summer 2027 internship opportunities.
